@@ -1,4 +1,4 @@
-// Mô hình JPA của điểm đến, gồm thông tin hiển thị, giá tham khảo và quy tắc kiểm tra dữ liệu bắt buộc.
+// Mô hình JPA của điểm đến, gồm thông tin hiển thị và quy tắc kiểm tra dữ liệu bắt buộc.
 
 package tourism_application.destination_service.model;
 
@@ -25,7 +25,6 @@ public class Destination
     @NotBlank(message = "Category cannot be empty")
     private String category;
     
-    private Double avgPrice;
     private String imageUrl;
 
     /** Tạo đối tượng điểm đến rỗng để JPA và bộ đọc JSON có thể khởi tạo. */
@@ -56,11 +55,6 @@ public class Destination
     public String getCategory() { return category; }
     /** Gán mã danh mục. */
     public void setCategory(String category) { this.category = category; }
-
-    /** Trả về giá tham khảo của điểm đến bằng VNĐ. */
-    public Double getAvgPrice() { return avgPrice; }
-    /** Gán giá tham khảo của điểm đến bằng VNĐ. */
-    public void setAvgPrice(Double avgPrice) { this.avgPrice = avgPrice; }
 
     /** Trả về URL ảnh minh họa. */
     public String getImageUrl() { return imageUrl; }

@@ -56,7 +56,6 @@ class AdminDestinationControllerTest {
         dest.setDescription("Khu dự trữ sinh quyển thế giới với biển xanh trong vắt");
         dest.setLocation("Quảng Nam");
         dest.setCategory("Beach & Relaxation");
-        dest.setAvgPrice(30.0);
         dest.setImageUrl("https://example.com/culaocham.jpg");
 
         MvcResult result = mockMvc.perform(post("/api/admin/destinations")

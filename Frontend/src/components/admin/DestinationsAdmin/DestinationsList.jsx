@@ -1,6 +1,6 @@
 // Hiển thị bảng quản trị điểm đến và các thao tác theo quyền TOUR_WRITE.
 
-import { categoryLabel, formatPrice, translateError } from "../../../utils/locale";
+import { categoryLabel, translateError } from "../../../utils/locale";
 import React, { useEffect, useState } from "react";
 import { getAllDestinations, deleteDestination } from "../../../api/adminApi";
 import { useHistory, useLocation } from "react-router-dom";
@@ -120,9 +120,6 @@ const DestinationsList = () => {
                 <p>
                   <b>Danh mục:</b> <span style={{ color: "#1abc9c", fontWeight: "600" }}>{categoryLabel(d.category)}</span>
                 </p>
-                {d.avgPrice && (
-                  <p><b>Chi phí TB:</b> {formatPrice(d.avgPrice)}</p>
-                )}
                 <p className="destination-description">{d.description}</p>
 
                 {canWrite && (

@@ -45,7 +45,7 @@ public class DestinationService
     }
 
     // Update existing destination
-    /** Tìm bản ghi hiện có rồi cập nhật các thuộc tính từ dữ liệu mới, gồm cả giá tham khảo. */
+    /** Tìm bản ghi hiện có rồi cập nhật các thuộc tính từ dữ liệu mới. */
     public Destination update(Long id, Destination updatedData) {
         Destination existing = getById(id);
 
@@ -53,7 +53,6 @@ public class DestinationService
         existing.setDescription(updatedData.getDescription());
         existing.setLocation(updatedData.getLocation());
         existing.setCategory(updatedData.getCategory());
-        existing.setAvgPrice(updatedData.getAvgPrice());
         existing.setImageUrl(updatedData.getImageUrl());
 
         return repository.save(existing);

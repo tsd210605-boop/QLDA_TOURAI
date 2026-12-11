@@ -18,7 +18,7 @@ Gateway chuyển `/api/destinations/**` và `/api/admin/destinations/**` đến 
 
 ## 2. Module quản lý điểm đến
 
-**Chức năng.** Khách xem địa danh theo nhóm. Nhân viên quản lý danh mục và dùng lại thông tin địa danh khi lập tour. [Destination.java](../Backend/destination-service/src/main/java/tourism_application/destination_service/model/Destination.java) ánh xạ vào `destinations_db.destinations`. Khóa `id` tự tăng. `name`, `location`, `category` có `@NotBlank`. Ba thuộc tính còn lại là `description`, `imageUrl`, `avgPrice` (giá tham khảo, kiểu Double).
+**Chức năng.** Khách xem địa danh theo nhóm. Nhân viên quản lý danh mục và dùng lại thông tin địa danh khi lập tour. [Destination.java](../Backend/destination-service/src/main/java/tourism_application/destination_service/model/Destination.java) ánh xạ vào `destinations_db.destinations`. Khóa `id` tự tăng. `name`, `location`, `category` có `@NotBlank`. Hai thuộc tính còn lại là `description`, `imageUrl`.
 
 ### 2.1. Khách duyệt điểm đến
 
@@ -46,7 +46,7 @@ Hai màn hình [DestinationsList.jsx](../Frontend/src/components/admin/Destinati
 | Lưu form sửa. `handleSubmit → updateDestination` | `PUT /api/admin/destinations/{id}` | `updateDestination → findById → setName/setDescription/setLocation/setCategory/setImageUrl → save`. ID từ URL xác định dòng cần sửa. Trả 200 và entity sau sửa. |
 | Xác nhận xóa. `handleDelete → deleteDestination` | `DELETE /api/admin/destinations/{id}` | `deleteDestination → deleteById`. Hàm controller trả `void`, thành công mặc định 200, thân rỗng. Giao diện lọc ID khỏi danh sách hiện tại. |
 
-**Dữ liệu của form.** `handleSubmit` kiểm tra tên, địa phương và danh mục có nội dung. Form gửi năm trường `name, description, location, category, imageUrl`. Giá trị chọn cho `category` là `Beach & Relaxation`, `Nature & Adventure`, `Cultural & Historical` hoặc `City Experience`. [locale.js](../Frontend/src/utils/locale.js) cung cấp `categoryLabel` để hiện nhãn tiếng Việt. Backend kiểm tra chuỗi danh mục khác trắng, không áp đặt danh sách bốn giá trị. Khi tạo trực tiếp qua API có thể gửi `avgPrice`. Form không có ô nhập giá và controller PUT giữ lại giá cũ. Sau POST/PUT thành công, form quay về `/admin/destinations` và danh sách tải lại.
+**Dữ liệu của form.** `handleSubmit` kiểm tra tên, địa phương và danh mục có nội dung. Form gửi năm trường `name, description, location, category, imageUrl`. Giá trị chọn cho `category` là `Beach & Relaxation`, `Nature & Adventure`, `Cultural & Historical` hoặc `City Experience`. [locale.js](../Frontend/src/utils/locale.js) cung cấp `categoryLabel` để hiện nhãn tiếng Việt. Backend kiểm tra chuỗi danh mục khác trắng, không áp đặt danh sách bốn giá trị. Điểm đến không có trường giá; form và API sử dụng cùng các trường thông tin trên. Sau POST/PUT thành công, form quay về `/admin/destinations` và danh sách tải lại.
 
 **Khi có lỗi.** Vi phạm `@Valid` trả 400 với JSON theo từng trường. GET chi tiết và PUT với ID không tồn tại đi vào `handleRuntimeException`, trả 500 với khóa `error`. DELETE gọi thẳng `deleteById` và không có bước kiểm tra tồn tại riêng. Ở giao diện, `deleteDestination` trả boolean `res.ok`, nhưng `DestinationsList.handleDelete` bỏ qua giá trị này. Vì thế, dòng biến mất trên màn hình chưa đủ để xác nhận máy chủ đã xóa nếu HTTP trả lỗi mà hàm không ném ngoại lệ. [GlobalExceptionHandler.java của điểm đến](../Backend/destination-service/src/main/java/tourism_application/destination_service/exception/GlobalExceptionHandler.java)
 
