@@ -1,3 +1,6 @@
+// Người thực hiện (theo Git, người đưa tệp vào kho): DuyTS
+// Ngày ghi nhận trong Git: 24/10/2026
+// Mô tả: Cấu hình truy cập HTTP khác nguồn cho booking-service.
 package tourism_app.booking_service.config;
 
 import org.springframework.context.annotation.Bean;

@@ -1,4 +1,6 @@
-// Hiển thị bảng tour quản trị và đường dẫn vào biểu mẫu sửa hoặc quản lý lịch trình.
+// Người thực hiện (theo phân công): Phạm Đức Vượng
+// Thời gian theo kế hoạch: 28/10/2026 – 04/11/2026
+// Mô tả: Hiển thị bảng tour quản trị và đường dẫn vào biểu mẫu sửa hoặc quản lý lịch trình.
 
 import { categoryLabel, formatDuration, formatPrice, translateError } from "../../../utils/locale";
 import React, { useEffect, useState } from "react";

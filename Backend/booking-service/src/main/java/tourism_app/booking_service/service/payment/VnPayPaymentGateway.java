@@ -1,3 +1,6 @@
+// Người thực hiện (theo Git, người đưa tệp vào kho): DuyTS
+// Ngày ghi nhận trong Git: 24/10/2026
+// Mô tả: Khởi tạo và xác minh giao dịch qua VNPay.
 package tourism_app.booking_service.service.payment;
 
 import org.springframework.beans.factory.annotation.Value;

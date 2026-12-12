@@ -1,3 +1,6 @@
+// Người thực hiện (theo Git, người đưa tệp vào kho): DuyTS
+// Ngày ghi nhận trong Git: 24/10/2026
+// Mô tả: Chuyển ngoại lệ thành phản hồi lỗi HTTP.
 package tourism_app.auth_service.exception;
 
 import org.springframework.http.HttpStatus;

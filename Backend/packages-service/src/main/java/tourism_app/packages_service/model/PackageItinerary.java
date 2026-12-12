@@ -1,4 +1,6 @@
-// Mô hình JPA của một ngày lịch trình, liên kết với tour cha qua package_id.
+// Người thực hiện (theo phân công): Phạm Đức Vượng
+// Thời gian theo kế hoạch: 28/10/2026 – 04/11/2026
+// Mô tả: Mô hình JPA của một ngày lịch trình, liên kết với tour cha qua package_id.
 
 package tourism_app.packages_service.model;
 

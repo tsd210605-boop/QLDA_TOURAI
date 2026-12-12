@@ -1,4 +1,6 @@
-// Hiển thị catalog địa danh theo nhóm trên trang điểm đến công khai.
+// Người thực hiện (theo phân công): Trần Sơn Duy
+// Thời gian theo kế hoạch: 21/10/2026 – 27/10/2026
+// Mô tả: Hiển thị catalog địa danh theo nhóm trên trang điểm đến công khai.
 
 import { categoryLabel } from "../../utils/locale";
 import React, { useEffect, useState } from "react";

@@ -1,3 +1,6 @@
+// Người thực hiện (theo Git, người đưa tệp vào kho): DuyTS
+// Ngày ghi nhận trong Git: 24/10/2026
+// Mô tả: Cung cấp API cho nghiệp vụ quản trị đơn đặt tour.
 package tourism_app.booking_service.controller.admin;
 
 import tourism_app.booking_service.model.Booking;

@@ -1,3 +1,6 @@
+// Người thực hiện (theo Git, người đưa tệp vào kho): DuyTS
+// Ngày ghi nhận trong Git: 24/10/2026
+// Mô tả: Xử lý nghiệp vụ người dùng.
 package tourism_app.auth_service.service;
 
 import org.springframework.security.crypto.bcrypt.BCryptPasswordEncoder;

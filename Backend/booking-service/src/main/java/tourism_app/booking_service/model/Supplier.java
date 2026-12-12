@@ -1,3 +1,6 @@
+// Người thực hiện (theo Git, người đưa tệp vào kho): DuyTS
+// Ngày ghi nhận trong Git: 24/10/2026
+// Mô tả: Ánh xạ dữ liệu nhà cung cấp vào mô hình của dịch vụ.
 package tourism_app.booking_service.model;
 
 import jakarta.persistence.*;

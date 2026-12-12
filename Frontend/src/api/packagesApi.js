@@ -1,4 +1,6 @@
-// Gọi API công khai để đọc catalog tour, chi tiết, lịch trình, tour liên quan và ưu đãi.
+// Người thực hiện (theo phân công): Phạm Đức Vượng
+// Thời gian theo kế hoạch: 28/10/2026 – 04/11/2026
+// Mô tả: Gọi API công khai để đọc catalog tour, chi tiết, lịch trình, tour liên quan và ưu đãi.
 
 import { ENDPOINTS } from "./config";
 

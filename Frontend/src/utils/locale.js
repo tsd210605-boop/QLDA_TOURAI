@@ -1,4 +1,6 @@
-// Đổi mã dữ liệu thành nhãn tiếng Việt và định dạng giá, thời lượng, ngày tháng và thông báo lỗi.
+// Người thực hiện (theo Git, người đưa tệp vào kho): The Fool
+// Ngày ghi nhận trong Git: 18/11/2026
+// Mô tả: Đổi mã dữ liệu thành nhãn tiếng Việt và định dạng giá, thời lượng, ngày tháng và thông báo lỗi.
 
 // Vietnamese display labels keep the API's existing category and booking values.
 export const tourCategories = [

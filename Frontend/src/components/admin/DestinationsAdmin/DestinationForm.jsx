@@ -1,4 +1,6 @@
-// Hiển thị biểu mẫu tạo hoặc sửa điểm đến, kiểm tra dữ liệu nhập và gửi API quản trị.
+// Người thực hiện (theo phân công): Trần Sơn Duy
+// Thời gian theo kế hoạch: 21/10/2026 – 27/10/2026
+// Mô tả: Hiển thị biểu mẫu tạo hoặc sửa điểm đến, kiểm tra dữ liệu nhập và gửi API quản trị.
 
 import { categoryLabel, translateError } from "../../../utils/locale";
 import React, { useEffect, useState } from "react";

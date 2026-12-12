@@ -1,3 +1,6 @@
+// Người thực hiện (theo Git, người đưa tệp vào kho): DuyTS
+// Ngày ghi nhận trong Git: 24/10/2026
+// Mô tả: Hiển thị biểu mẫu đặt tour theo yêu cầu.
 import React, { useState } from "react";
 import { createBooking } from "../../api/bookingsApi";
 import { getUserId } from "../../utils/auth";

@@ -1,4 +1,6 @@
-// Bảo vệ truy cập màn hình quản trị trên React theo vai trò của phiên hiện tại.
+// Người thực hiện (theo Git, người đưa tệp vào kho): DuyTS
+// Ngày ghi nhận trong Git: 24/10/2026
+// Mô tả: Bảo vệ truy cập màn hình quản trị trên React theo vai trò của phiên hiện tại.
 
 import React from "react";
 import { Redirect } from "react-router-dom";

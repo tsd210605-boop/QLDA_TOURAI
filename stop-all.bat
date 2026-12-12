@@ -1,4 +1,7 @@
 @echo off
+rem Người thực hiện (theo Git, người đưa tệp vào kho): DuyTS
+rem Ngày ghi nhận trong Git: 26/10/2026
+rem Mô tả: Dừng các tiến trình chạy ứng dụng.
 chcp 65001 >nul
 title TravelBook - Dung Toan Bo He Thong
 color 0C

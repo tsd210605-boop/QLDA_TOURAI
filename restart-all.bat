@@ -1,4 +1,7 @@
 @echo off
+rem Người thực hiện (theo Git, người đưa tệp vào kho): DuyTS
+rem Ngày ghi nhận trong Git: 26/10/2026
+rem Mô tả: Khởi động lại các dịch vụ của ứng dụng.
 chcp 65001 >nul
 title TravelBook - Khoi Dong Lai Toan Bo He Thong
 color 0E

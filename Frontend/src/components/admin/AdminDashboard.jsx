@@ -1,4 +1,6 @@
-// Dựng giao diện quản trị và khai báo route cho các màn hình điểm đến, tour và lịch trình.
+// Người thực hiện (theo Git, người đưa tệp vào kho): DuyTS
+// Ngày ghi nhận trong Git: 24/10/2026
+// Mô tả: Dựng giao diện quản trị và khai báo route cho các màn hình điểm đến, tour và lịch trình.
 
 import React from "react";
 import Sidebar from "./Sidebar";

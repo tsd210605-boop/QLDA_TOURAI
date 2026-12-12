@@ -1,4 +1,6 @@
-// Hiển thị thông tin tóm tắt của tour trên catalog và danh sách tour liên quan.
+// Người thực hiện (theo phân công): Phạm Đức Vượng
+// Thời gian theo kế hoạch: 28/10/2026 – 04/11/2026
+// Mô tả: Hiển thị thông tin tóm tắt của tour trên catalog và danh sách tour liên quan.
 
 import { categoryLabel, formatDuration, formatPrice } from "../../utils/locale";
 import React from "react";

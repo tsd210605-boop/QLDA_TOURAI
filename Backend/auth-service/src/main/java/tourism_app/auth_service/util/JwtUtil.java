@@ -1,3 +1,6 @@
+// Người thực hiện (theo Git, người đưa tệp vào kho): DuyTS
+// Ngày ghi nhận trong Git: 24/10/2026
+// Mô tả: Tạo và kiểm tra token JWT cho tài khoản.
 package tourism_app.auth_service.util;
 
 import com.auth0.jwt.JWT;

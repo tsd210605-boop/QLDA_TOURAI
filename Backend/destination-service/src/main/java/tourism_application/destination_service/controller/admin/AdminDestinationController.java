@@ -1,4 +1,6 @@
-// Cung cấp API quản trị điểm đến và gọi trực tiếp DestinationRepository để đọc hoặc ghi dữ liệu.
+// Người thực hiện (theo phân công): Trần Sơn Duy; Phạm Đức Vượng
+// Thời gian theo kế hoạch: Trần Sơn Duy 21/10/2026 – 27/10/2026; Phạm Đức Vượng 28/10/2026 – 04/11/2026
+// Mô tả: Cung cấp API quản trị điểm đến và gọi trực tiếp DestinationRepository để đọc hoặc ghi dữ liệu.
 
 package tourism_application.destination_service.controller.admin;
 

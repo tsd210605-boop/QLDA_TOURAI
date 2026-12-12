@@ -1,3 +1,6 @@
+// Người thực hiện (theo Git, người đưa tệp vào kho): DuyTS
+// Ngày ghi nhận trong Git: 24/10/2026
+// Mô tả: Gửi yêu cầu HTTP cho nghiệp vụ xác thực tài khoản.
 import { translateError } from "../utils/locale";
 import { API } from "./config";
 import { authHeaders } from "../utils/auth";

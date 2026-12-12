@@ -1,4 +1,6 @@
-// Quản lý thông tin đăng nhập trong localStorage và tạo header xác thực cho các lời gọi API.
+// Người thực hiện (theo Git, người đưa tệp vào kho): DuyTS
+// Ngày ghi nhận trong Git: 24/10/2026
+// Mô tả: Quản lý thông tin đăng nhập trong localStorage và tạo header xác thực cho các lời gọi API.
 
 const TOKEN_KEY = "token";
 const USER_ID_KEY = "userId";

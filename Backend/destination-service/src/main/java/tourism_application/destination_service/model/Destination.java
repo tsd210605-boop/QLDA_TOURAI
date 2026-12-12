@@ -1,4 +1,6 @@
-// Mô hình JPA của điểm đến, gồm thông tin hiển thị và quy tắc kiểm tra dữ liệu bắt buộc.
+// Người thực hiện (theo phân công): Trần Sơn Duy
+// Thời gian theo kế hoạch: 21/10/2026 – 27/10/2026
+// Mô tả: Mô hình JPA của điểm đến, gồm thông tin hiển thị và quy tắc kiểm tra dữ liệu bắt buộc.
 
 package tourism_application.destination_service.model;
 

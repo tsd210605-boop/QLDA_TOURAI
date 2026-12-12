@@ -1,3 +1,6 @@
+// Người thực hiện (theo Git, người đưa tệp vào kho): DuyTS
+// Ngày ghi nhận trong Git: 24/10/2026
+// Mô tả: Khai báo giao diện làm việc với cổng thanh toán.
 package tourism_app.booking_service.service.payment;
 
 import tourism_app.booking_service.model.Booking;

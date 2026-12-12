@@ -1,3 +1,6 @@
+# Người thực hiện (theo Git, người đưa tệp vào kho): DuyTS
+# Ngày ghi nhận trong Git: 26/10/2026
+# Mô tả: Khởi động các dịch vụ backend và giao diện.
 # scripts/start-all.ps1
 $root = Split-Path -Parent $PSScriptRoot
 

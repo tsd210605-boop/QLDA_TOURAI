@@ -1,3 +1,6 @@
+// Người thực hiện (theo Git, người đưa tệp vào kho): DuyTS
+// Ngày ghi nhận trong Git: 24/10/2026
+// Mô tả: Hiển thị đăng nhập quản trị.
 import { roleLabel, translateError } from "../../utils/locale";
 import React, { useState } from "react";
 import { Link, useHistory } from "react-router-dom";

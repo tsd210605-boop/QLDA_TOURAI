@@ -1,4 +1,6 @@
-// Chuyển lỗi từ quá trình xử lý REST thành mã HTTP và nội dung JSON cho frontend.
+// Người thực hiện (theo Git, người đưa tệp vào kho): DuyTS
+// Ngày ghi nhận trong Git: 24/10/2026
+// Mô tả: Chuyển lỗi từ quá trình xử lý REST thành mã HTTP và nội dung JSON cho frontend.
 
 package tourism_app.packages_service.exception;
 

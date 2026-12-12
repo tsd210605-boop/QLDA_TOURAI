@@ -1,3 +1,6 @@
+// Người thực hiện (theo Git, người đưa tệp vào kho): DuyTS
+// Ngày ghi nhận trong Git: 24/10/2026
+// Mô tả: Cấu hình xác thực và phân quyền của auth-service.
 package tourism_app.auth_service.config;
 
 import org.springframework.context.annotation.Bean;

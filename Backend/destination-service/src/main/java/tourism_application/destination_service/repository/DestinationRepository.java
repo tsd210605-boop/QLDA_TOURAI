@@ -1,4 +1,6 @@
-// Ánh xạ thao tác Spring Data JPA vào bảng destinations và khai báo truy vấn theo danh mục.
+// Người thực hiện (theo phân công): Trần Sơn Duy
+// Thời gian theo kế hoạch: 21/10/2026 – 27/10/2026
+// Mô tả: Ánh xạ thao tác Spring Data JPA vào bảng destinations và khai báo truy vấn theo danh mục.
 
 package tourism_application.destination_service.repository;
 

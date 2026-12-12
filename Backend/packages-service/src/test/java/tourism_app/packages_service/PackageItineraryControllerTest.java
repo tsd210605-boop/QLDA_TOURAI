@@ -1,3 +1,6 @@
+// Người thực hiện (theo phân công): Cả nhóm
+// Thời gian theo kế hoạch: 05/11/2026 – 07/11/2026
+// Mô tả: Kiểm thử các thao tác của PackageItineraryController trong packages-service.
 package tourism_app.packages_service;
 
 import org.junit.jupiter.api.BeforeEach;

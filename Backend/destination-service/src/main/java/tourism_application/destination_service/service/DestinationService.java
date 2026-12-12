@@ -1,4 +1,6 @@
-// Xử lý truy vấn điểm đến công khai và cung cấp các hàm ghi dữ liệu điểm đến ở tầng service.
+// Người thực hiện (theo phân công): Trần Sơn Duy
+// Thời gian theo kế hoạch: 21/10/2026 – 27/10/2026
+// Mô tả: Xử lý truy vấn điểm đến công khai và cung cấp các hàm ghi dữ liệu điểm đến ở tầng service.
 
 package tourism_application.destination_service.service;
 

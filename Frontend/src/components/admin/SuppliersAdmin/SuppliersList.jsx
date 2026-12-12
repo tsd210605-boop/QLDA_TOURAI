@@ -1,3 +1,6 @@
+// Người thực hiện (theo Git, người đưa tệp vào kho): DuyTS
+// Ngày ghi nhận trong Git: 24/10/2026
+// Mô tả: Hiển thị danh sách nhà cung cấp.
 import { formatPrice, serviceTypeLabel, translateError } from "../../../utils/locale";
 import React, { useState, useEffect } from "react";
 import { getAllSuppliers, createSupplier } from "../../../api/operationsApi";

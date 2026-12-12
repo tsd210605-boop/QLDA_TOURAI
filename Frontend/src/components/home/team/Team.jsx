@@ -1,3 +1,6 @@
+// Người thực hiện (theo Git, người đưa tệp vào kho): DuyTS
+// Ngày ghi nhận trong Git: 24/10/2026
+// Mô tả: Hiển thị đội ngũ tư vấn du lịch.
 import React from "react"
 import Heading from "../../common/Heading"
 import { team } from "../../data/Data"

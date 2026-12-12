@@ -1,4 +1,6 @@
-// Gửi request quản trị cho tour, lịch trình, điểm đến và đơn đặt tour qua cấu hình API dùng chung.
+// Người thực hiện (theo phân công): Trần Sơn Duy; Phạm Đức Vượng; Cả nhóm
+// Thời gian theo kế hoạch: Trần Sơn Duy 21/10/2026 – 27/10/2026; Phạm Đức Vượng 28/10/2026 – 04/11/2026; Cả nhóm 05/11/2026 – 07/11/2026
+// Mô tả: Gửi request quản trị cho tour, lịch trình, điểm đến và đơn đặt tour qua cấu hình API dùng chung.
 
 import { translateError } from "../utils/locale";
 import { ENDPOINTS } from "./config";

@@ -1,3 +1,6 @@
+// Người thực hiện (theo Git, người đưa tệp vào kho): DuyTS
+// Ngày ghi nhận trong Git: 24/10/2026
+// Mô tả: Hiển thị trang khám phá tour du lịch.
 import React from "react"
 import Back from "../common/Back"
 import RecentCard from "../home/recent/RecentCard"

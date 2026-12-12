@@ -1,4 +1,6 @@
-// Mô hình JPA của tour và quan hệ với các ngày lịch trình, dùng cho catalog và API quản trị.
+// Người thực hiện (theo phân công): Phạm Đức Vượng
+// Thời gian theo kế hoạch: 28/10/2026 – 04/11/2026
+// Mô tả: Mô hình JPA của tour và quan hệ với các ngày lịch trình, dùng cho catalog và API quản trị.
 
 package tourism_app.packages_service.model;
 

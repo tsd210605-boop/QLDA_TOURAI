@@ -1,3 +1,6 @@
+// Người thực hiện (theo phân công): Cả nhóm
+// Thời gian theo kế hoạch: 05/11/2026 – 07/11/2026
+// Mô tả: Kiểm thử adminApi.
 import { getAllDestinations, addItinerary, getPackageItineraries, deleteItinerary } from "./adminApi";
 import { ENDPOINTS } from "./config";
 

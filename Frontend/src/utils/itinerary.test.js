@@ -1,3 +1,6 @@
+// Người thực hiện (theo phân công): Cả nhóm
+// Thời gian theo kế hoạch: 05/11/2026 – 07/11/2026
+// Mô tả: Kiểm thử itinerary.
 import { getDurationDays, firstAvailableDay } from "./itinerary";
 
 test.each(["3 days", "3 ngày", "3", "3N2Đ", "3 ngày 2 đêm", " 3 DAYS / 2 NIGHTS "])("reads duration %s", (duration) => {

@@ -1,4 +1,6 @@
-// Quản lý biểu mẫu tạo hoặc sửa tour và lấy điểm đến từ danh mục quản trị.
+// Người thực hiện (theo phân công): Phạm Đức Vượng
+// Thời gian theo kế hoạch: 28/10/2026 – 04/11/2026
+// Mô tả: Quản lý biểu mẫu tạo hoặc sửa tour và lấy điểm đến từ danh mục quản trị.
 
 import { categoryLabel, translateError } from "../../../utils/locale";
 import React, { useEffect, useState } from "react";

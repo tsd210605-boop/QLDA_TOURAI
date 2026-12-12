@@ -1,3 +1,6 @@
+// Người thực hiện (theo Git, người đưa tệp vào kho): DuyTS
+// Ngày ghi nhận trong Git: 24/10/2026
+// Mô tả: Kiểm tra JWT và trích xuất danh tính người dùng.
 package tourism_app.booking_service.security;
 
 import com.auth0.jwt.JWT;

@@ -1,4 +1,6 @@
-// Cung cấp API CRUD tour cho trang quản trị và thao tác trực tiếp qua PackageRepository.
+// Người thực hiện (theo phân công): Phạm Đức Vượng
+// Thời gian theo kế hoạch: 28/10/2026 – 04/11/2026
+// Mô tả: Cung cấp API CRUD tour cho trang quản trị và thao tác trực tiếp qua PackageRepository.
 
 package tourism_app.packages_service.controller.admin;
 

@@ -1,3 +1,6 @@
+// Người thực hiện (theo Git, người đưa tệp vào kho): DuyTS
+// Ngày ghi nhận trong Git: 24/10/2026
+// Mô tả: Hiển thị các thẻ tour trong danh sách gợi ý.
 import { categoryLabel } from "../../../utils/locale";
 import React from "react";
 import { list } from "../../data/Data";

@@ -1,3 +1,6 @@
+# Người thực hiện (theo Git, người đưa tệp vào kho): DuyTS
+# Ngày ghi nhận trong Git: 24/10/2026
+# Mô tả: Đóng gói Frontend thành image Docker.
 FROM node:20 AS build
 
 WORKDIR /app

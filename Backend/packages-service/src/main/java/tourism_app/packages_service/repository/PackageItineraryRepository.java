@@ -1,4 +1,6 @@
-// Cung cấp thao tác JPA trên bảng package_itinerary, gồm truy vấn theo tour cha.
+// Người thực hiện (theo phân công): Phạm Đức Vượng
+// Thời gian theo kế hoạch: 28/10/2026 – 04/11/2026
+// Mô tả: Cung cấp thao tác JPA trên bảng package_itinerary, gồm truy vấn theo tour cha.
 
 package tourism_app.packages_service.repository;
 

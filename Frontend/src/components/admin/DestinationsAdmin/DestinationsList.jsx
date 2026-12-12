@@ -1,4 +1,6 @@
-// Hiển thị bảng quản trị điểm đến và các thao tác theo quyền TOUR_WRITE.
+// Người thực hiện (theo phân công): Trần Sơn Duy
+// Thời gian theo kế hoạch: 21/10/2026 – 27/10/2026
+// Mô tả: Hiển thị bảng quản trị điểm đến và các thao tác theo quyền TOUR_WRITE.
 
 import { categoryLabel, translateError } from "../../../utils/locale";
 import React, { useEffect, useState } from "react";

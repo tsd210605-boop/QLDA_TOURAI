@@ -1,4 +1,6 @@
-// Mô hình JPA lưu nội dung, phần trăm giảm giá, thời gian áp dụng và hình ảnh của ưu đãi tour.
+// Người thực hiện (theo Git, người đưa tệp vào kho): DuyTS
+// Ngày ghi nhận trong Git: 24/10/2026
+// Mô tả: Mô hình JPA lưu nội dung, phần trăm giảm giá, thời gian áp dụng và hình ảnh của ưu đãi tour.
 
 package tourism_app.packages_service.model;
 

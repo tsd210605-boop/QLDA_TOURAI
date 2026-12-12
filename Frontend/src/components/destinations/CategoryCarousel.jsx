@@ -1,4 +1,6 @@
-// Hiển thị các danh mục điểm đến theo dạng băng chuyền để người dùng chuyển tới nhóm cần xem.
+// Người thực hiện (theo phân công): Trần Sơn Duy
+// Thời gian theo kế hoạch: 21/10/2026 – 27/10/2026
+// Mô tả: Hiển thị các danh mục điểm đến theo dạng băng chuyền để người dùng chuyển tới nhóm cần xem.
 
 import { categoryLabel } from "../../utils/locale";
 import React, { useState } from "react";

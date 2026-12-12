@@ -1,4 +1,6 @@
-// Cung cấp API quản trị để liệt kê, xem riêng, thêm, sửa và xóa các ngày lịch trình.
+// Người thực hiện (theo phân công): Phạm Đức Vượng
+// Thời gian theo kế hoạch: 28/10/2026 – 04/11/2026
+// Mô tả: Cung cấp API quản trị để liệt kê, xem riêng, thêm, sửa và xóa các ngày lịch trình.
 
 package tourism_app.packages_service.controller.admin;
 

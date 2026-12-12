@@ -1,3 +1,6 @@
+// Người thực hiện (theo Git, người đưa tệp vào kho): DuyTS
+// Ngày ghi nhận trong Git: 24/10/2026
+// Mô tả: Cung cấp API cho nghiệp vụ hóa đơn.
 package tourism_app.booking_service.controller;
 
 import org.springframework.http.ResponseEntity;

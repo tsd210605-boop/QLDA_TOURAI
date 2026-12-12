@@ -1,4 +1,7 @@
 @echo off
+rem Người thực hiện (theo Git, người đưa tệp vào kho): DuyTS
+rem Ngày ghi nhận trong Git: 26/10/2026
+rem Mô tả: Khởi động các dịch vụ backend và giao diện.
 setlocal EnableDelayedExpansion
 title TravelBook - Khoi Dong Toan Bo He Thong
 color 0A

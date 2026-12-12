@@ -1,3 +1,6 @@
+// Người thực hiện (theo Git, người đưa tệp vào kho): DuyTS
+// Ngày ghi nhận trong Git: 24/10/2026
+// Mô tả: Truy cập và lưu dữ liệu người dùng.
 package tourism_app.auth_service.repository;
 
 import tourism_app.auth_service.model.User;

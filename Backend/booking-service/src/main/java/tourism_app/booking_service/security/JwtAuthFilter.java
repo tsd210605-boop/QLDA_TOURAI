@@ -1,3 +1,6 @@
+// Người thực hiện (theo Git, người đưa tệp vào kho): DuyTS
+// Ngày ghi nhận trong Git: 24/10/2026
+// Mô tả: Đọc token và xác thực các yêu cầu HTTP.
 package tourism_app.booking_service.security;
 
 import jakarta.servlet.FilterChain;

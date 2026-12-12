@@ -1,4 +1,6 @@
-// Tập trung URL gốc và đường dẫn API để frontend gửi request đến Gateway.
+// Người thực hiện (theo phân công): Trần Sơn Duy; Cả nhóm
+// Thời gian theo kế hoạch: Trần Sơn Duy 16/10/2026 – 20/10/2026; Cả nhóm 05/11/2026 – 07/11/2026
+// Mô tả: Tập trung URL gốc và đường dẫn API để frontend gửi request đến Gateway.
 
 /** Bỏ dấu gạch chéo cuối URL gốc trước khi nối đường dẫn endpoint. */
 const trimSlash = (url) => (url || "").replace(/\/$/, "");

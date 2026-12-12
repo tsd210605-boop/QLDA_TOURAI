@@ -1,4 +1,6 @@
-// Đọc thời lượng tour và xác định ngày còn trống để gợi ý trên form lịch trình.
+// Người thực hiện (theo phân công): Phạm Đức Vượng
+// Thời gian theo kế hoạch: 28/10/2026 – 04/11/2026
+// Mô tả: Đọc thời lượng tour và xác định ngày còn trống để gợi ý trên form lịch trình.
 
 // Keep the accepted duration formats in sync with PackageItineraryService.
 /** Đọc số ngày nguyên dương từ chuỗi thời lượng, giữ cùng giới hạn số nguyên với backend. */

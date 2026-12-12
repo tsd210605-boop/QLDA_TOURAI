@@ -1,3 +1,6 @@
+// Người thực hiện (theo Git, người đưa tệp vào kho): DuyTS
+// Ngày ghi nhận trong Git: 24/10/2026
+// Mô tả: Hiển thị các thẻ gợi ý dịch vụ cho chuyến đi.
 import React from "react"
 import { featured } from "../../data/Data"
 

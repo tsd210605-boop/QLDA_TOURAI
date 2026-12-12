@@ -1,3 +1,6 @@
+// Người thực hiện (theo Git, người đưa tệp vào kho): DuyTS
+// Ngày ghi nhận trong Git: 24/10/2026
+// Mô tả: Hiển thị màn hình quản lý người dùng và quyền.
 import { moduleLabel, permissionLabel, roleLabel, translateError } from "../../../utils/locale";
 import React, { useState, useEffect } from "react";
 import {

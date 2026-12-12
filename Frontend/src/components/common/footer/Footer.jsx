@@ -1,3 +1,6 @@
+// Người thực hiện (theo Git, người đưa tệp vào kho): DuyTS
+// Ngày ghi nhận trong Git: 24/10/2026
+// Mô tả: Hiển thị chân trang và thông tin liên hệ.
 import React from "react";
 import { footer } from "../../data/Data";
 import "./footer.css";

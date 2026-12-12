@@ -1,3 +1,6 @@
+// Người thực hiện (theo Git, người đưa tệp vào kho): DuyTS
+// Ngày ghi nhận trong Git: 24/10/2026
+// Mô tả: Hiển thị biểu mẫu quản trị đơn đặt tour.
 import { translateError } from "../../../utils/locale";
 import React, { useEffect, useState } from "react";
 import { getBookingById, updateBooking } from "../../../api/adminApi";

@@ -1,3 +1,6 @@
+// Người thực hiện (theo Git, người đưa tệp vào kho): DuyTS
+// Ngày ghi nhận trong Git: 24/10/2026
+// Mô tả: Mô phỏng cổng thanh toán.
 package tourism_app.booking_service.service.payment;
 
 import org.springframework.stereotype.Component;

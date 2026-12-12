@@ -1,3 +1,6 @@
+// Người thực hiện (theo Git, người đưa tệp vào kho): DuyTS
+// Ngày ghi nhận trong Git: 24/10/2026
+// Mô tả: Xử lý nghiệp vụ thanh toán.
 package tourism_app.booking_service.service.payment;
 
 import org.springframework.stereotype.Service;

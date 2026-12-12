@@ -1,4 +1,6 @@
-// Thiết lập chuỗi Spring Security cho dịch vụ và phân quyền truy cập API quản trị.
+// Người thực hiện (theo Git, người đưa tệp vào kho): DuyTS
+// Ngày ghi nhận trong Git: 24/10/2026
+// Mô tả: Thiết lập chuỗi Spring Security cho dịch vụ và phân quyền truy cập API quản trị.
 
 package tourism_app.packages_service.config;
 

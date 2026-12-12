@@ -1,4 +1,6 @@
-// Đọc Bearer JWT và đưa danh tính từ token hợp lệ vào SecurityContext của request.
+// Người thực hiện (theo Git, người đưa tệp vào kho): DuyTS
+// Ngày ghi nhận trong Git: 24/10/2026
+// Mô tả: Đọc Bearer JWT và đưa danh tính từ token hợp lệ vào SecurityContext của request.
 
 package tourism_application.destination_service.security;
 

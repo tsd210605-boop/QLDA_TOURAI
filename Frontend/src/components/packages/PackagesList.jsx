@@ -1,4 +1,6 @@
-// Hiển thị catalog tour công khai, bộ lọc chuyên mục và băng chuyền ưu đãi.
+// Người thực hiện (theo phân công): Phạm Đức Vượng
+// Thời gian theo kế hoạch: 28/10/2026 – 04/11/2026
+// Mô tả: Hiển thị catalog tour công khai, bộ lọc chuyên mục và băng chuyền ưu đãi.
 
 import { categoryLabel } from "../../utils/locale";
 import React, { useEffect, useState } from "react";

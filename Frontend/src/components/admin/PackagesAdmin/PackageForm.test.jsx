@@ -1,3 +1,6 @@
+// Người thực hiện (theo phân công): Cả nhóm
+// Thời gian theo kế hoạch: 05/11/2026 – 07/11/2026
+// Mô tả: Kiểm thử PackageForm.
 import React from "react";
 import "@testing-library/jest-dom";
 import { render, screen, within } from "@testing-library/react";

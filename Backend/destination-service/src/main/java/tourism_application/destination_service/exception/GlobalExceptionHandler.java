@@ -1,4 +1,6 @@
-// Chuyển lỗi từ quá trình xử lý REST thành mã HTTP và nội dung JSON cho frontend.
+// Người thực hiện (theo phân công): Trần Sơn Duy
+// Thời gian theo kế hoạch: 21/10/2026 – 27/10/2026
+// Mô tả: Chuyển lỗi từ quá trình xử lý REST thành mã HTTP và nội dung JSON cho frontend.
 
 package tourism_application.destination_service.exception;
 

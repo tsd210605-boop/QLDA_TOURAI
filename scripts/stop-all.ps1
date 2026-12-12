@@ -1,3 +1,6 @@
+# Người thực hiện (theo Git, người đưa tệp vào kho): DuyTS
+# Ngày ghi nhận trong Git: 26/10/2026
+# Mô tả: Dừng các tiến trình chạy ứng dụng.
 # scripts/stop-all.ps1
 $ports = @(8080, 8081, 8082, 8083, 8084, 3000, 3001)
 $found = $false

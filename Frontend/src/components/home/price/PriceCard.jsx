@@ -1,3 +1,6 @@
+// Người thực hiện (theo Git, người đưa tệp vào kho): DuyTS
+// Ngày ghi nhận trong Git: 24/10/2026
+// Mô tả: Hiển thị các thẻ hành trình theo mức giá.
 import React from "react";
 import { Link } from "react-router-dom";
 import { price } from "../../data/Data";

@@ -1,4 +1,6 @@
-// Đọc danh sách ưu đãi tour cho API công khai.
+// Người thực hiện (theo Git, người đưa tệp vào kho): DuyTS
+// Ngày ghi nhận trong Git: 24/10/2026
+// Mô tả: Đọc danh sách ưu đãi tour cho API công khai.
 
 package tourism_app.packages_service.service;
 

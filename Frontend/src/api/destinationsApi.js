@@ -1,4 +1,6 @@
-// Khai báo các lời gọi HTTP đến tuyến API công khai của điểm đến.
+// Người thực hiện (theo phân công): Trần Sơn Duy
+// Thời gian theo kế hoạch: 21/10/2026 – 27/10/2026
+// Mô tả: Khai báo các lời gọi HTTP đến tuyến API công khai của điểm đến.
 
 import { translateError } from "../utils/locale";
 import { ENDPOINTS } from "./config";

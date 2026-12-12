@@ -1,3 +1,6 @@
+// Người thực hiện (theo Git, người đưa tệp vào kho): DuyTS
+// Ngày ghi nhận trong Git: 24/10/2026
+// Mô tả: Hiển thị menu điều hướng của quản trị viên.
 import { roleLabel } from "../../utils/locale";
 import React from "react";
 import { Link, useLocation } from "react-router-dom";

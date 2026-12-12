@@ -1,4 +1,6 @@
-// Khai báo các route React công khai và chuyển khu vực quản trị qua AdminRoute.
+// Người thực hiện (theo Git, người đưa tệp vào kho): DuyTS
+// Ngày ghi nhận trong Git: 24/10/2026
+// Mô tả: Khai báo các route React công khai và chuyển khu vực quản trị qua AdminRoute.
 
 import React from "react";
 import Header from "../common/header/Header";

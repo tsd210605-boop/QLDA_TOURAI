@@ -1,3 +1,6 @@
+// Người thực hiện (theo Git, người đưa tệp vào kho): The Fool
+// Ngày ghi nhận trong Git: 18/11/2026
+// Mô tả: Kiểm thử biểu mẫu đặt tour theo gói.
 import React from "react";
 import "@testing-library/jest-dom";
 import { render, screen, waitFor } from "@testing-library/react";

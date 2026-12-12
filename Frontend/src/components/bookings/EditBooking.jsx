@@ -1,3 +1,6 @@
+// Người thực hiện (theo Git, người đưa tệp vào kho): DuyTS
+// Ngày ghi nhận trong Git: 24/10/2026
+// Mô tả: Hiển thị biểu mẫu cập nhật đơn đặt tour.
 import { bookingTypeLabel, formatPrice } from "../../utils/locale";
 import React, { useEffect, useState } from "react";
 import { useParams, useHistory } from "react-router-dom"; // v5
