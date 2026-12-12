@@ -2,6 +2,17 @@
 
 Tài liệu theo dấu một thao tác từ màn hình React đến bảng MySQL và quay lại giao diện. Phạm vi nghiệp vụ lấy từ *THIET_KE_CHI_TIET_BACKEND (2).docx*. Đường dẫn HTTP, tên hàm, điều kiện kiểm tra và kết quả bên dưới bám theo mã nguồn hiện tại. Các giá trị ID trong ví dụ chỉ dùng để minh họa.
 
+## Phân công và ngày thực hiện theo kế hoạch
+
+| Công việc | Người thực hiện | Thời gian theo kế hoạch | Mô tả ngắn |
+|---|---|---|---|
+| Thiết lập ứng dụng và CSDL | Trần Sơn Duy | 16/10/2026 – 20/10/2026 | Khởi tạo dịch vụ, cấu hình kết nối MySQL và định tuyến yêu cầu từ giao diện đến API. |
+| Quản lý điểm đến (mục 2) | Trần Sơn Duy | 21/10/2026 – 27/10/2026 | Cho khách duyệt điểm đến theo danh mục và cho nhân viên thêm, xem, sửa, xóa điểm đến có kiểm tra dữ liệu. |
+| Quản lý tour và lịch trình (mục 3–4) | Phạm Đức Vượng | 28/10/2026 – 04/11/2026 | Cho khách tìm và xem tour. Nhân viên quản lý tour, liên kết điểm đến và cập nhật lịch trình từng ngày. |
+| Tích hợp Frontend–Backend | Cả nhóm | 05/11/2026 – 07/11/2026 | Kiểm tra dữ liệu gửi từ giao diện đến API và kết quả hiển thị lại cho người dùng. |
+
+Theo [nhật ký lập trình, mục 1](./nhat_ky_lap_trinh.md), nhóm hoàn thành tích hợp ngày **08/11/2026**, muộn một ngày so với kế hoạch.
+
 ## 1. Một request đi qua hệ thống như thế nào?
 
 | Thứ tự | File tham gia | Dữ liệu đi qua |

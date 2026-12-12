@@ -1,5 +1,3 @@
--- Bổ sung cột mã điểm đến và số ngày, rồi điền số ngày từ chuỗi thời lượng đã lưu.
-
 -- Preserve the original text; new writes store the duration as integer days.
 ALTER TABLE packages ADD COLUMN destination_id BIGINT NULL;
 ALTER TABLE packages ADD COLUMN duration_days INT NULL;
